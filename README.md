@@ -31,7 +31,7 @@ traced back to real data gets rejected, not shipped.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [choffeshop-qr-menu](https://github.com/hdqsta/choffeshop-qr-menu) | QR table ordering for a coffee shop with dynamic QRIS payments, cashier/bar boards, thermal receipts | Laravel, Livewire, Midtrans/Xendit |
+| [coffee-shop-qr-menu](https://github.com/hdqsta/coffee-shop-qr-menu) | QR table ordering for a coffee shop with dynamic QRIS payments, cashier/bar boards, thermal receipts | Laravel, Livewire, Midtrans/Xendit |
 | [telegram-finance-bot](https://github.com/hdqsta/telegram-finance-bot) | Logs income/expenses from plain chat messages into a self-hosted Firefly III ledger | Laravel, Firefly III, Docker |
 | [konsul-dosen-mahasiswa](https://github.com/hdqsta/konsul-dosen-mahasiswa) | Lecturer–student consultation booking, in plain PHP with CSRF tokens, login rate limiting and role checks | PHP, MySQL |
 
