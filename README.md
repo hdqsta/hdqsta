@@ -1,4 +1,4 @@
-# Hi, I'm Hatta 👋
+<p align="center"><img src="./assets/banner.png" alt="I build web apps that replace manual work" width="100%" /></p>
 
 I build internal tools that replace spreadsheet-driven business processes: billing, collection,
 project aging, approvals. The kind of work where the real problem isn't the CRUD, it's that
