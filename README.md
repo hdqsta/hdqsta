@@ -18,7 +18,7 @@ traced back to real data gets rejected, not shipped.
 | Project | Problem → what it does | Stack |
 |---|---|---|
 | [SIMONA](https://github.com/hdqsta/monitoring-aging-aktivasi-layanan) | Project aging was counted by hand in Excel and nobody could tell who changed what → daily auto-aging, locked progress updates until blockers are filled in, and an audit panel that shows who touched each record | Laravel 11, MySQL, Alpine.js |
-| [sales-and-collection-app](https://github.com/hdqsta/sales-and-collection-app) | Overdue invoices tracked across scattered notes → receivable aging, sales follow-up log, and generated collection letters (SP1–SP3, isolation, termination) | Laravel, React, Inertia.js |
+| [sales-and-collection-app](https://github.com/hdqsta/sales-and-collection-app) | No real-time aging view, billing data typed in by hand and collection letters drafted manually → automatic aging categories (Lancar, Aging 0–4), Excel/CSV import with per-row error reports, sales follow-ups with target cash-in dates, and numbered printable collection letters | Laravel 12, React 19, Inertia.js |
 | [prebilling-and-collection](https://github.com/hdqsta/prebilling-and-collection) | Task status lived in chats and personal spreadsheets, deadlines slipped and extensions were agreed verbally → shared task board with a 4-stage workflow, round-robin PIC assignment, real-time H-7/H-3/H-1 deadline reminders, and recorded extension approvals | Laravel 12, Reverb, MySQL |
 
 ## AI, with guardrails
