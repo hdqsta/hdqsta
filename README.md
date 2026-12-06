@@ -20,6 +20,7 @@ traced back to real data gets rejected, not shipped.
 | [SIMONA](https://github.com/hdqsta/monitoring-aging-aktivasi-layanan) | Project aging was counted by hand in Excel and nobody could tell who changed what → daily auto-aging, locked progress updates until blockers are filled in, and an audit panel that shows who touched each record | Laravel 11, MySQL, Alpine.js |
 | [sales-and-collection-app](https://github.com/hdqsta/sales-and-collection-app) | No real-time aging view, billing data typed in by hand and collection letters drafted manually → automatic aging categories (Lancar, Aging 0–4), Excel/CSV import with per-row error reports, sales follow-ups with target cash-in dates, and numbered printable collection letters | Laravel 12, React 19, Inertia.js |
 | [prebilling-and-collection](https://github.com/hdqsta/prebilling-and-collection) | Task status lived in chats and personal spreadsheets, deadlines slipped and extensions were agreed verbally → shared task board with a 4-stage workflow, round-robin PIC assignment, real-time H-7/H-3/H-1 deadline reminders, and recorded extension approvals | Laravel 12, Reverb, MySQL |
+| [docsort](https://github.com/hdqsta/docsort) | Scanned billing and contract paperwork piled up as scan_0042.pdf, had to be renamed by hand, and couldn't be sent to cloud OCR → local OCR that proposes consistent file names from master data and sends anything uncertain to a review queue with the reason, 1,040 tests | Python, FastAPI, Tesseract, OpenCV |
 
 ## AI, with guardrails
 
@@ -42,6 +43,8 @@ traced back to real data gets rejected, not shipped.
 ![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Alpine.js](https://img.shields.io/badge/Alpine.js-2D3441?style=for-the-badge&logo=alpinedotjs&logoColor=8BC0D0)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
